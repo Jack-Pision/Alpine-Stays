@@ -1,6 +1,6 @@
 # Aurelia Alpine Stays
 
-A boutique alpine hotel booking website featuring winter destinations across Zermatt, Innsbruck, and Chamonix. Built with Next.js 16, React 19, and Tailwind CSS v4.
+A boutique alpine hotel booking website featuring winter destinations in Innsbruck and Chamonix. Built with Next.js 16, React 19, and Tailwind CSS v4.
 
 ![Aurelia Alpine Stays](public/images/hero-alpine-hotel.webp)
 
@@ -10,7 +10,7 @@ A boutique alpine hotel booking website featuring winter destinations across Zer
 - **Room detail pages** with image gallery, facts, amenities, and booking panel
 - **Booking flow** with date selection, guest form, and confirmation
 - **Responsive design** across mobile, tablet, and desktop
-- **AI-generated WebP imagery** — 9 custom images totaling ~1.8 MB
+- **AI-generated WebP imagery** — 9 unique images, zero duplicates, ~1.8 MB total
 - **OKLCH color system** with custom design tokens
 - **Custom SVG logo** and brand identity
 
@@ -66,18 +66,18 @@ src/
 │   └── locations/            # LocationCard, FeaturedLocations
 ├── lib/
 │   ├── data/
-│   │   ├── rooms.ts          # 8 rooms across 3 hotels
-│   │   └── hotels.ts         # 3 hotel locations
+│   │   ├── rooms.ts          # 6 rooms across 2 hotels
+│   │   └── hotels.ts         # 2 hotel locations
 │   └── utils.ts              # formatPrice, cn, generateConfirmationCode
 public/
-└── images/                   # 9 WebP images (~1.8 MB total)
+└── images/                   # 9 unique WebP images (~1.8 MB total)
 ```
 
 ## Data
 
-- **3 hotels**: Zermatt (Switzerland), Innsbruck (Austria), Chamonix (France)
-- **8 rooms**: King rooms, suites, studios, family chalets, terrace rooms
-- **9 images**: Hero, room interiors, lounge, spa, breakfast — all AI-generated WebP
+- **2 hotels**: Innsbruck (Austria), Chamonix (France)
+- **6 rooms**: King rooms, suites, studios, family chalets, terrace rooms
+- **9 images**: Hero, room interiors, lounge, spa, breakfast — all AI-generated WebP, each used exactly once
 
 ## Design System
 
