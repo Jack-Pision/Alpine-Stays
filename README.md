@@ -1,36 +1,98 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Aurelia Alpine Stays
+
+A boutique alpine hotel booking website featuring winter destinations across Zermatt, Innsbruck, and Chamonix. Built with Next.js 16, React 19, and Tailwind CSS v4.
+
+![Aurelia Alpine Stays](public/images/hero-alpine-hotel.webp)
+
+## Features
+
+- **Room browsing** with filters (destination, room type, capacity, price range, amenities)
+- **Room detail pages** with image gallery, facts, amenities, and booking panel
+- **Booking flow** with date selection, guest form, and confirmation
+- **Responsive design** across mobile, tablet, and desktop
+- **AI-generated WebP imagery** — 9 custom images totaling ~1.8 MB
+- **OKLCH color system** with custom design tokens
+- **Custom SVG logo** and brand identity
+
+## Tech Stack
+
+| Layer | Technology |
+|-------|-----------|
+| Framework | Next.js 16.2 (App Router, Turbopack) |
+| UI | React 19.2 |
+| Styling | Tailwind CSS v4 |
+| Forms | React Hook Form + Zod |
+| Icons | Lucide React |
+| Fonts | Fraunces (headings) + Geist (body) |
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+# Install dependencies
+npm install
+
+# Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# Build for production
+npm run build
+
+# Start production server
+npm run start
+
+# Lint
+npm run lint
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+src/
+├── app/
+│   ├── page.tsx              # Homepage (hero, search, locations, rooms, amenities)
+│   ├── booking/page.tsx      # Booking form + confirmation
+│   ├── rooms/
+│   │   ├── page.tsx          # Room listing with filters
+│   │   └── [id]/page.tsx     # Room detail page
+│   ├── layout.tsx            # Root layout with fonts
+│   └── globals.css           # Design tokens, colors, shadows
+├── components/
+│   ├── ui/                   # Button, Card, Input, Select, Badge, Skeleton, etc.
+│   ├── layout/               # SiteHeader, SiteFooter
+│   ├── rooms/                # RoomCard, RoomFilterPanel, RoomGallery, etc.
+│   ├── booking/              # BookingForm, PriceSummary, ConfirmationCard
+│   └── locations/            # LocationCard, FeaturedLocations
+├── lib/
+│   ├── data/
+│   │   ├── rooms.ts          # 8 rooms across 3 hotels
+│   │   └── hotels.ts         # 3 hotel locations
+│   └── utils.ts              # formatPrice, cn, generateConfirmationCode
+public/
+└── images/                   # 9 WebP images (~1.8 MB total)
+```
 
-## Learn More
+## Data
 
-To learn more about Next.js, take a look at the following resources:
+- **3 hotels**: Zermatt (Switzerland), Innsbruck (Austria), Chamonix (France)
+- **8 rooms**: King rooms, suites, studios, family chalets, terrace rooms
+- **9 images**: Hero, room interiors, lounge, spa, breakfast — all AI-generated WebP
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Design System
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **Colors**: OKLCH color space for perceptual uniformity
+- **Shadows**: 5-level depth system (xs → xl) using OKLCH opacity
+- **Typography**: Fraunces serif for headings, Geist sans for body
+- **Border radius**: Consistent `rounded-xl` across all interactive elements
+- **Focus styles**: Subtle 1px accent outline on keyboard navigation
 
-## Deploy on Vercel
+## Author
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+**Jack Pision**
+- [GitHub](https://github.com/Jack-Pision)
+- [X / Twitter](https://x.com/Jack_pision)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## License
+
+This is a demo portfolio project.
