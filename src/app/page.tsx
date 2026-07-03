@@ -84,8 +84,9 @@ export default function HomePage() {
         <Container>
           <SectionHeader
             eyebrow="Our locations"
-            heading="Three alpine destinations"
-            description="Quiet mountain towns across Switzerland, Austria, and France — each with its own character, views, and winter rhythm."
+            heading="Two alpine destinations"
+            description="Quiet mountain towns across Austria and France — each with its own character, views, and winter rhythm."
+            align="center"
             className="mb-12"
           />
           <FeaturedLocations />

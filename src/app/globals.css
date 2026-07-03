@@ -133,19 +133,9 @@ input[type="date"]::-webkit-calendar-picker-indicator {
 
 /* ─── Scrollbar ─── */
 ::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
+  display: none;
 }
 
-::-webkit-scrollbar-track {
-  background: transparent;
-}
-
-::-webkit-scrollbar-thumb {
-  background: oklch(0.75 0.02 70);
-  border-radius: var(--radius-full);
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: oklch(0.6 0.02 70);
+html {
+  scrollbar-width: none;
 }
