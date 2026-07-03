@@ -20,12 +20,12 @@ export function SiteHeader() {
     <header className="sticky top-0 z-50 bg-background/80 backdrop-blur-md border-b border-border/40">
       <Container>
         <div className="flex items-center justify-between h-16">
-          <div className="flex items-center gap-2">
+          <Link href="/" className="flex items-center gap-2">
             <Logo className="h-7 w-7 text-primary" />
             <span className="font-heading text-lg font-semibold text-primary">
               Aurelia Alpine Stays
             </span>
-          </div>
+          </Link>
 
           <nav className="hidden md:flex items-center gap-8">
             {navLinks.map((link) => (

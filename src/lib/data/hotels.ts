@@ -12,18 +12,6 @@ export type HotelLocation = {
 
 export const hotels: HotelLocation[] = [
   {
-    id: "zermatt",
-    name: "Aurelia Zermatt Retreat",
-    city: "Zermatt",
-    country: "Switzerland",
-    address: "Riedstrasse 18, 3920 Zermatt, Switzerland",
-    description:
-      "A quiet alpine retreat surrounded by snowy peaks, ski trails, and peaceful winter walking routes.",
-    rating: 4.9,
-    image: "",
-    amenities: ["Ski storage", "Wellness spa", "Fireplace lounge", "Mountain breakfast"],
-  },
-  {
     id: "innsbruck",
     name: "Aurelia Innsbruck House",
     city: "Innsbruck",

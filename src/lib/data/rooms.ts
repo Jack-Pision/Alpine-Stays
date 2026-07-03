@@ -33,7 +33,7 @@ export type Room = {
 export const rooms: Room[] = [
   {
     id: "alpine-king",
-    hotelId: "zermatt",
+    hotelId: "innsbruck",
     name: "Alpine King Room",
     slug: "alpine-king-room",
     description:
@@ -50,7 +50,7 @@ export const rooms: Room[] = [
   },
   {
     id: "snow-view-suite",
-    hotelId: "zermatt",
+    hotelId: "chamonix",
     name: "Snow View Suite",
     slug: "snow-view-suite",
     description:
@@ -83,38 +83,6 @@ export const rooms: Room[] = [
     roomType: "suite",
   },
   {
-    id: "mountain-loft",
-    hotelId: "innsbruck",
-    name: "Mountain Loft Room",
-    slug: "mountain-loft-room",
-    description:
-      "A refined loft-style room with high ceilings, oak details, and a calm winter city view.",
-    pricePerNight: 310,
-    capacity: 2,
-    bedType: "Queen bed",
-    size: "38 m²",
-    images: [],
-    amenities: ["Workspace", "High-speed Wi-Fi", "Heated floors", "Smart TV"],
-    available: true,
-    roomType: "room",
-  },
-  {
-    id: "nordic-twin",
-    hotelId: "innsbruck",
-    name: "Nordic Twin Room",
-    slug: "nordic-twin-room",
-    description:
-      "A clean and practical twin room for friends, colleagues, or short alpine city stays.",
-    pricePerNight: 240,
-    capacity: 2,
-    bedType: "Two twin beds",
-    size: "30 m²",
-    images: [],
-    amenities: ["Twin beds", "High-speed Wi-Fi", "Breakfast included", "Desk"],
-    available: true,
-    roomType: "room",
-  },
-  {
     id: "glacier-premium-suite",
     hotelId: "chamonix",
     name: "Glacier View Premium Suite",
@@ -132,7 +100,7 @@ export const rooms: Room[] = [
   },
   {
     id: "family-chalet-studio",
-    hotelId: "zermatt",
+    hotelId: "chamonix",
     name: "Family Chalet Studio",
     slug: "family-chalet-studio",
     description:
