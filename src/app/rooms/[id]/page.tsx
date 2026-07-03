@@ -3,7 +3,7 @@
 import { useParams, useRouter, useSearchParams } from "next/navigation";
 import { useState, useMemo, Suspense } from "react";
 import Link from "next/link";
-import { ArrowLeft, Users, AlertCircle } from "lucide-react";
+import { ArrowLeft, Users, AlertCircle, Mountain } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 import { Badge } from "@/components/ui/Badge";
@@ -184,14 +184,20 @@ function RoomDetailContent() {
                     return (
                       <Card key={sr.id} className="hover:shadow-md transition-shadow duration-300">
                         <div className="relative aspect-[16/10] overflow-hidden">
-                          <Image
-                            src={sr.images[0]}
-                            alt={sr.name}
-                            fill
-                            unoptimized
-                            className="object-cover"
-                            sizes="(max-width: 640px) 100vw, 50vw"
-                          />
+                          {sr.images.length > 0 ? (
+                            <Image
+                              src={sr.images[0]}
+                              alt={sr.name}
+                              fill
+                              unoptimized
+                              className="object-cover"
+                              sizes="(max-width: 640px) 100vw, 50vw"
+                            />
+                          ) : (
+                            <div className="absolute inset-0 bg-surface-muted flex items-center justify-center">
+                              <Mountain className="h-10 w-10 text-text-soft/40" />
+                            </div>
+                          )}
                         </div>
                         <CardContent className="p-4">
                           <h3 className="font-heading text-base font-semibold text-text-main">

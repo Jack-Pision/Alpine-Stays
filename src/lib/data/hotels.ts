@@ -20,7 +20,7 @@ export const hotels: HotelLocation[] = [
     description:
       "A quiet alpine retreat surrounded by snowy peaks, ski trails, and peaceful winter walking routes.",
     rating: 4.9,
-    image: "/images/hero-alpine-hotel.webp",
+    image: "",
     amenities: ["Ski storage", "Wellness spa", "Fireplace lounge", "Mountain breakfast"],
   },
   {
@@ -32,7 +32,7 @@ export const hotels: HotelLocation[] = [
     description:
       "A refined city-and-mountain hotel for ski weekends, scenic winter stays, and relaxed business travel.",
     rating: 4.8,
-    image: "/images/fireplace-lounge.webp",
+    image: "/images/mountain-breakfast.webp",
     amenities: ["Workspace rooms", "Airport transfer", "Sauna access", "High-speed Wi-Fi"],
   },
   {

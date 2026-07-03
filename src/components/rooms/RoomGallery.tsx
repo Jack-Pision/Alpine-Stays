@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { useState } from "react";
+import { Mountain } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 interface RoomGalleryProps {
@@ -11,6 +12,14 @@ interface RoomGalleryProps {
 
 export function RoomGallery({ images, alt }: RoomGalleryProps) {
   const [activeIndex, setActiveIndex] = useState(0);
+
+  if (images.length === 0) {
+    return (
+      <div className="relative aspect-[16/10] rounded-2xl overflow-hidden bg-surface-muted flex items-center justify-center">
+        <Mountain className="h-16 w-16 text-text-soft/40" />
+      </div>
+    );
+  }
 
   return (
     <div className="space-y-3">

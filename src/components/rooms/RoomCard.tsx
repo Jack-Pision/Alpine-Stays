@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { Users, BedDouble, Maximize } from "lucide-react";
+import { Users, BedDouble, Maximize, Mountain } from "lucide-react";
 import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
 import { Card, CardContent } from "@/components/ui/Card";
@@ -13,18 +13,25 @@ interface RoomCardProps {
 
 export function RoomCard({ room }: RoomCardProps) {
   const hotel = getHotelForRoom(room);
+  const hasImage = room.images.length > 0;
 
   return (
     <Card className="group hover:shadow-md transition-shadow duration-300">
       <div className="relative aspect-[4/3] overflow-hidden">
-        <Image
-          src={room.images[0]}
-          alt={room.name}
-          fill
-          unoptimized
-          className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
-          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-        />
+        {hasImage ? (
+          <Image
+            src={room.images[0]}
+            alt={room.name}
+            fill
+            unoptimized
+            className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
+            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+          />
+        ) : (
+          <div className="absolute inset-0 bg-surface-muted flex items-center justify-center">
+            <Mountain className="h-12 w-12 text-text-soft/40" />
+          </div>
+        )}
         {room.featured && (
           <Badge variant="featured" className="absolute top-3 left-3">
             Featured
